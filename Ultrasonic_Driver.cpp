@@ -4,8 +4,8 @@
 #define US_ECHO_PIN   A1
 #define US_TIMEOUT_US 25000UL
 
-#define DOOR_CLOSED_CM   10   // أقل من كده = الباب مقفول (متر ونص... اتنين متر)
-#define DOOR_OPENED_CM   15    // أكبر من كده = الباب اتفتح
+#define DOOR_CLOSED_CM   11   // أقل من كده = الباب مقفول (متر ونص... اتنين متر)
+#define DOOR_OPENED_CM   18    // أكبر من كده = الباب اتفتح
 #define CONFIRM_COUNT    4      // قراءات متتالية للتأكيد
 #define READ_INTERVAL_MS 5
 
